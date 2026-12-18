@@ -1,0 +1,10 @@
+CARA MEMASANG (XAMPP)
+=====================
+1. Salin folder aset-lab ke C:\xampp\htdocs\aset-lab
+2. Nyalakan Apache dan MySQL di XAMPP.
+3. Buka http://localhost/phpmyadmin, login sebagai root.
+4. Tab Import -> pilih database.sql -> klik Import.
+   (Hanya SATU file ini. Migrasi v2.0 sudah termasuk di dalamnya.)
+5. Buka http://localhost/aset-lab/ dan masuk memakai akun yang sudah diberikan terpisah.
+
+Mode demo nonaktif. Sandi akun tidak disimpan di proyek ini.

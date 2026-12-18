@@ -1,0 +1,2 @@
+[2026-12-03 17:22:18] PDOException: SQLSTATE[HY000] [1045] Access denied for user 'app_publik'@'localhost' (using password: YES) @ fungsi.php:101
+[2026-12-03 17:22:20] PDOException: SQLSTATE[HY000] [1045] Access denied for user 'app_publik'@'localhost' (using password: YES) @ fungsi.php:101

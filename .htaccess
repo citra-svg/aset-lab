@@ -1,0 +1,4 @@
+<FilesMatch "\.(sql|md|py|log)$">
+  Require all denied
+</FilesMatch>
+Options -Indexes
